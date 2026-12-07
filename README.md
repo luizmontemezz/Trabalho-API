@@ -33,13 +33,13 @@ HTML5 semântico · CSS3 (Flexbox, Grid e Media Queries) · JavaScript (Fetch, a
 É necessária conexão com a internet. O proxy público usado pelo projeto pode apresentar instabilidade ou limites próprios.
 
 ## Capturas de tela
-Site qunado aberto pela primeira vez:
+Site quando aberto pela primeira vez:
 <img width="1916" height="916" alt="image" src="https://github.com/user-attachments/assets/488978e6-19d3-40fc-8229-2a5e2c01ced5" />
 
 Resultado de uma pesquisa:
 <img width="1917" height="915" alt="image" src="https://github.com/user-attachments/assets/4e3f67d6-ca93-4c6f-897f-1a33c5df8983" />
 
-Opcoes de ordenacao:
+Opções de ordenação:
 <img width="1912" height="916" alt="image" src="https://github.com/user-attachments/assets/c7d04f72-a0b8-4fc1-a995-a84893612f4b" />
 
 O site salva suas pesquisas:
