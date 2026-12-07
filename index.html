@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pesquise músicas, artistas e álbuns usando o catálogo do Deezer.">
+  <title>Somaria — Catálogo de músicas</title>
+  <meta name="theme-color" content="#101014">
+  <link rel="preconnect" href="https://proxy.cors.dev">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="topo">
+    <a class="marca" href="#" aria-label="Somaria, página inicial"><span class="marca-icone">♫</span> somaria</a>
+    <p>Explore músicas, artistas e novos sons.</p>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="titulo">
+      <p class="etiqueta"><span class="ponto"></span> CATÁLOGO MUSICAL</p>
+      <h1 id="titulo">Encontre a trilha<br><span>da sua próxima descoberta.</span></h1>
+      <p class="subtitulo">Explore milhões de faixas, encontre artistas e descubra novos sons no catálogo do Deezer.</p>
+      <form id="form-busca" class="busca">
+        <label class="sr-only" for="termo">Nome da música, artista ou álbum</label>
+        <input id="termo" name="termo" type="search" placeholder="Ex.: Radiohead, Nights, Beyoncé..." required>
+        <button type="submit">Buscar <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="dica">Experimente pesquisar pelo nome de um artista ou música.</p>
+
+      <!-- Histórico salvo no localStorage -->
+      <div id="historico-buscas" class="historico" hidden></div>
+    </section>
+
+    <section class="secao-resultados" aria-labelledby="titulo-resultados">
+      <div class="cabecalho-resultados">
+        <div>
+          <p class="etiqueta">EXPLORE O CATÁLOGO</p>
+          <h2 id="titulo-resultados">Suas descobertas</h2>
+        </div>
+        <label class="ordenacao" for="ordenar">Ordenar
+          <select id="ordenar">
+            <option value="relevance">Relevância</option>
+            <option value="title">Nome da música (A–Z)</option>
+            <option value="artist">Artista (A–Z)</option>
+            <option value="duration">Duração</option>
+          </select>
+        </label>
+      </div>
+
+      <p id="status" class="status" role="status" aria-live="polite">Digite o nome de uma música, artista ou álbum para começar.</p>
+      <div id="resultados" class="grade-musicas"></div>
+      <nav id="paginacao" class="paginacao" aria-label="Paginação" hidden>
+        <button id="anterior" type="button" class="secundario">← Anterior</button>
+        <span id="pagina-atual">Página 1</span>
+        <button id="proximo" type="button" class="secundario">Próxima →</button>
+      </nav>
+    </section>
+  </main>
+
+  <footer>
+    <p>Luiz F. e Vitor · Somaria</p>
+    <p>Dados musicais fornecidos pela API do Deezer. A reprodução e os links pertencem ao Deezer.</p>
+  </footer>
+</body>
+
+</html>
